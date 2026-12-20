@@ -1,0 +1,47 @@
+
+# 🐍 Python Learning Journey
+
+Welcome to my Python learning repository!
+
+I am a B.Tech student strengthening my programming fundamentals through hands-on coding, problem-solving, and practical exercises.
+
+## 📚 Learning Progress
+
+- [x] Python Basics
+- [x] Conditional Statements
+- [x] Loops
+- [x] Strings
+- [x] Functions
+- [x] Lambda Functions
+- [x] Map and Filter
+- [ ] Comprehensions
+- [ ] Exception Handling
+- [ ] File Handling
+- [ ] Object-Oriented Programming
+
+## 💻 Latest Practice
+
+| Program | Description |
+|---|---|
+| lambda.py | Addition using lambda functions |
+| map.py | Converting strings to uppercase |
+| filter.py | Extracting even numbers |
+
+## 🛠️ Technologies & Tools
+
+- Python
+- Visual Studio Code
+- Git & GitHub
+
+## 🎯 Career Goal
+
+To become a skilled Full-Stack Developer with AI integration capabilities and build practical solutions to real-world problems.
+
+## 🔗 Connect With Me
+
+- [LinkedIn](https://www.linkedin.com/in/aravind-komire-a70a48351/)
+- [GitHub](https://github.com/Aravind-16-Jly)
+
+---
+
+Learning consistently. Building skills. Improving every day. 🚀
