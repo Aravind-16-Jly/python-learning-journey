@@ -26,7 +26,7 @@ I am a B.Tech student strengthening my programming fundamentals through hands-on
 | lambda.py | Addition using lambda functions |
 | map.py | Converting strings to uppercase |
 | filter.py | Extracting even numbers |
-| [comprehensions.py](comprehensions.py) | List, dictionary, set and nested comprehensions, conditional expressions and generators |
+| [comprehensions.py]| List, dictionary, set and nested comprehensions, conditional expressions and generators |
 
 ## 🛠️ Technologies & Tools
 
