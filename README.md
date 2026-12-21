@@ -14,7 +14,7 @@ I am a B.Tech student strengthening my programming fundamentals through hands-on
 - [x] Functions
 - [x] Lambda Functions
 - [x] Map and Filter
-- [ ] Comprehensions
+- [x] Comprehensions
 - [ ] Exception Handling
 - [ ] File Handling
 - [ ] Object-Oriented Programming
@@ -26,6 +26,7 @@ I am a B.Tech student strengthening my programming fundamentals through hands-on
 | lambda.py | Addition using lambda functions |
 | map.py | Converting strings to uppercase |
 | filter.py | Extracting even numbers |
+| [comprehensions.py](comprehensions.py) | List, dictionary, set and nested comprehensions, conditional expressions and generators |
 
 ## 🛠️ Technologies & Tools
 
