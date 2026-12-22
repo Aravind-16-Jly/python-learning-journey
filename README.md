@@ -27,6 +27,7 @@ I am a B.Tech student strengthening my programming fundamentals through hands-on
 | map.py | Converting strings to uppercase |
 | filter.py | Extracting even numbers |
 | [comprehensions.py]| List, dictionary, set and nested comprehensions, conditional expressions and generators |
+| file_handling.py| Creating a file, writing a file, reading a file, appending a file|
 
 ## 🛠️ Technologies & Tools
 
