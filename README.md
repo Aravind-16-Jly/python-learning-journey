@@ -16,7 +16,7 @@ I am a B.Tech student strengthening my programming fundamentals through hands-on
 - [x] Map and Filter
 - [x] Comprehensions
 - [ ] Exception Handling
-- [ ] File Handling
+- [x] File Handling
 - [ ] Object-Oriented Programming
 
 ## 💻 Latest Practice
