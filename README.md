@@ -17,6 +17,7 @@ I am a B.Tech student strengthening my programming fundamentals through hands-on
 - [x] Comprehensions
 - [x] File Handling
 - [x] Exception handling
+- [x] modules and packages
 - [ ] Object-Oriented Programming
 
 ## 💻 Latest Practice
@@ -29,6 +30,7 @@ I am a B.Tech student strengthening my programming fundamentals through hands-on
 | [comprehensions.py]| List, dictionary, set and nested comprehensions, conditional expressions and generators |
 | file_handling.py| Creating a file, writing a file, reading a file, appending a file|
 |Exception_handling.py| Exception is an error occurs while program is running| 
+|modules and packages | covered topics about modules and packages|
 ## 🛠️ Technologies & Tools
 
 - Python
